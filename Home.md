@@ -101,35 +101,6 @@ import { getParameterByName, rawHtmlResponse } from './std';
 import { Form, Page } from './dom';
 ```
 
-#### HTML Header and Footer
-
-```javascript
-const _headerDef = `<meta name="viewport" content="width=device-width,initial-scale=1"/>
-    <link rel="icon" type="image/x-icon" href="https://blaineharper.com/assets/favicon.ico">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://parking.indianhills.edu/stylesheets/ihcc.css">
-    <link rel="stylesheet" href="https://parking.indianhills.edu/stylesheets/bs.add.css">
-    <link rel="stylesheet" href="https://parking.indianhills.edu/stylesheets/bs.add.dev.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.js"><\/script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"><\/script>
-    <script src="/js/jQuery.dirty.js"><\/script>
-    <script src="https://cdn.datatables.net/v/dt/jszip-2.5.0/dt-1.13.4/b-2.3.6/b-html5-2.3.6/b-print-2.3.6/datatables.min.js"><\/script>
-    <script src="https://kit.fontawesome.com/5496aaa581.js" crossorigin="anonymous"><\/script>`;
-```
-
-```javascript
-const copyright = `<span id="footerText">${new Date().getFullYear()} © ${site_meta.copyright}</span>`;
-const _footerDef = `<div class="mx-auto">
-        <div id="footer_motto" class="mx-auto ihcc-left-bar p-3 shadow-lg ihcc-sand bg-gradient text-center panel rounded-0" style="width:15%; min-width:10rem; margin-bottom:7.5rem;">
-            <i>Start your own Cloudflare Worker project <a href="https://github.com/bhar2254/cloudflare-workers-starter">here!</a></i>
-        </div>
-    </div>
-    <footer id="mainFooter" class="mx-auto shadow-lg p-2 text-center ihcc-light-grey bg-gradient sticky-footer">
-        ${copyright}
-    </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"><\/script>`;
-```
-
 #### Main Function
 
 ```javascript
